@@ -74,9 +74,13 @@ experience:
 #   date: 2021
 
 service:
-- name: Reviewer of IEEE Transactions on Industrial Informatics
-- name: Reviewer of AAAI Conference on Artificial Intelligence
-- name: Reviewer of Nature Water
+- name: >-
+    Journal reviewer: <i>Nature Water</i>, <i>ACM Computing Surveys</i>, <i>Water Research</i>, <i>IEEE TIP</i>, <i>IEEE TII</i>,
+    <i>Pattern Recognition</i>, <i>Sustainable Cities and Society</i>, <i>Information Sciences</i>, <i>Journal of Hydrology</i>,
+    <i>Computers and Electronics in Agriculture</i>, <i>npj Artificial Intelligence</i>, <i>Environmental Modelling &amp; Software</i>,
+    <i>IEEE RAL</i>, <i>NHESS</i>, <i>IJDRR</i>, <i>Smart Agricultural Technology</i>, <i>Geomatics, Natural Hazards and Risk</i>,
+    <i>Artificial Intelligence in Geosciences</i>, <i>Scientific Reports</i>, <i>Frontiers in Marine Science</i>, <i>Urban Water Journal</i>
+- name: "Conference reviewer: AAAI"
 
 # Feel free to replace the footer text if you would like to, but I will greatly appreciate it 
 # if you keep the link to the template so that more people can benefit from it. Thanks!
